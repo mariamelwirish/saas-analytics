@@ -1,16 +1,26 @@
-# React + Vite
+# SaaS Analytics.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A test page to compare and evaluate three analytics tools: *PostHog**, **Umami**, and **OpenReplay*.
 
-Currently, two official plugins are available:
+## Running locally
+```bash
+npm install
+npm run dev
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Environment variables
+Copy `.env.example` to `.env` and fill in your own values.
 
-## React Compiler
+## Umami self-hosted (Docker)
+A local self-hosted Umami instance (app + PostgreSQL) is defined in `docker-compose.yml`.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+docker compose up -d      # starts umami + db
+docker compose ps         # confirm both containers healthy
+docker compose down       # stop
+```
+Runs on `http://localhost:3000`. Default login `admin` / `umami`
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Comparison Notes & Results.
+Check out [here](https://mariamelwirish.notion.site/SaaS-Analytics-Tools-Comparison-3ba72029a06f80dfa3acf5dce882aff4?source=copy_link).
