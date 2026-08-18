@@ -8,19 +8,16 @@ import { PostHogProvider } from '@posthog/react' // +
 import Tracker from '@openreplay/tracker';
 
 
-posthog.init(import.meta.env.VITE_POSTHOG_PROJECT_TOKEN, { // +
-  api_host: import.meta.env.VITE_POSTHOG_HOST, // +
-  defaults: '2026-05-30', // +
-}); // +
-
-
-
+posthog.init(import.meta.env.VITE_POSTHOG_PROJECT_TOKEN, { 
+  api_host: import.meta.env.VITE_POSTHOG_HOST, 
+  defaults: '2026-05-30', 
+}); 
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <PostHogProvider client={posthog}> // +
+    <PostHogProvider client={posthog}> 
       <App />
-    </PostHogProvider> // +
+    </PostHogProvider> 
   </StrictMode>,
 )
 
